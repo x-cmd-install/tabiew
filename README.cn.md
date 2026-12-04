@@ -36,7 +36,7 @@ x install tabiew
 
 ## 流行度
 
-- **Star**: 3,198 · **Fork**: 102 · **开放 issue**: 103 · **贡献者**: 21
+- **Star**: 3,199 · **Fork**: 102 · **开放 issue**: 103 · **贡献者**: 21
 
 ## 累计统计
 
@@ -46,12 +46,12 @@ x install tabiew
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-03 | 1 | 0 | 8 | 1 | 6 | 49 |
-| 90d | 2026-09-03 | 3 | 0 | 8 | 3 | 8 | 141 |
-| last180d | 2026-06-05 | 6 | 2 | 9 | 4 | 12 | 405 |
-| 360d | 2025-12-07 | 9 | 7 | 10 | 14 | 18 | 700 |
-| last720d | 2024-12-12 | 21 | 19 | 10 | 64 | 20 | 1304 |
+| 30d | 2026-11-04 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-05 | 1 | 0 | 8 | 1 | 6 | 49 |
+| 90d | 2026-09-05 | 3 | 0 | 8 | 2 | 8 | 141 |
+| last180d | 2026-06-07 | 6 | 2 | 9 | 4 | 12 | 405 |
+| 360d | 2025-12-09 | 9 | 7 | 10 | 14 | 18 | 700 |
+| last720d | 2024-12-14 | 20 | 19 | 10 | 64 | 20 | 1292 |
 
 ## Release 资产
 
@@ -72,6 +72,17 @@ x install tabiew
 | [tw-x86_64-unknown-linux-gnu](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-gnu) | 74.3 MiB | `native/linux/x64/glibc` |
 | [tw-x86_64-unknown-linux-musl](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-musl) | 74.4 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tabiew) 上共有 **18** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.16.0` | ✅ latest |
+| Homebrew | `0.16.0` | ✅ latest |
+| Nix unstable | `0.16.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 tabiew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tabiew` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -81,4 +92,4 @@ tabiew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:07:00Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:11:40Z._

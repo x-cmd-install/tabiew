@@ -36,7 +36,7 @@ Total: **30,897** lines of code across **595** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,198 · **Forks**: 102 · **Open issues**: 103 · **Contributors**: 21
+- **Stars**: 3,199 · **Forks**: 102 · **Open issues**: 103 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **30,897** lines of code across **595** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-03 | 1 | 0 | 8 | 1 | 6 | 49 |
-| 90d | 2026-09-03 | 3 | 0 | 8 | 3 | 8 | 141 |
-| last180d | 2026-06-05 | 6 | 2 | 9 | 4 | 12 | 405 |
-| 360d | 2025-12-07 | 9 | 7 | 10 | 14 | 18 | 700 |
-| last720d | 2024-12-12 | 21 | 19 | 10 | 64 | 20 | 1304 |
+| 30d | 2026-11-04 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-05 | 1 | 0 | 8 | 1 | 6 | 49 |
+| 90d | 2026-09-05 | 3 | 0 | 8 | 2 | 8 | 141 |
+| last180d | 2026-06-07 | 6 | 2 | 9 | 4 | 12 | 405 |
+| 360d | 2025-12-09 | 9 | 7 | 10 | 14 | 18 | 700 |
+| last720d | 2024-12-14 | 20 | 19 | 10 | 64 | 20 | 1292 |
 
 ## Release assets
 
@@ -72,6 +72,17 @@ Total: **30,897** lines of code across **595** files in the top 5 languages.
 | [tw-x86_64-unknown-linux-gnu](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-gnu) | 74.3 MiB | `native/linux/x64/glibc` |
 | [tw-x86_64-unknown-linux-musl](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-musl) | 74.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/tabiew). **9** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.16.0` | ✅ latest |
+| Homebrew | `0.16.0` | ✅ latest |
+| Nix unstable | `0.16.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tabiew` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +92,4 @@ Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:06:59Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:11:40Z._
