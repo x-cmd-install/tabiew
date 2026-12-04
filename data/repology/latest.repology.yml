@@ -127,7 +127,7 @@
     - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: tabiew
   visiblename: tabiew
   version: 0.16.0
@@ -138,15 +138,15 @@
     - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: tabiew
-  binname: tabiew
   visiblename: tabiew
   version: 0.16.0
-  origversion: 0.16.0-1
+  origversion: null
   status: newest
-  summary: A lightweight TUI to view and query CSV files
+  summary: Lightweight, terminal-based application to view and query delimiter separated value formatted documents, such as CSV and TSV files
+  maintainers:
+    - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
