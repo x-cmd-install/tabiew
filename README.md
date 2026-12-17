@@ -14,14 +14,14 @@ x install tabiew
 
 ## Code insight
 
-Total: **30,897** lines of code across **595** files in the top 5 languages.
+Total: **31,203** lines of code across **597** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 30,514 | 84 | 4,311 | 591 |
-| Toml | 192 | 0 | 15 | 2 |
+| Rust | 30,817 | 88 | 4,342 | 593 |
+| Toml | 195 | 0 | 15 | 2 |
 | Sh | 191 | 12 | 30 | 1 |
-| Markdown | 0 | 135 | 51 | 1 |
+| Markdown | 0 | 136 | 51 | 1 |
 
 ## Source
 
@@ -31,27 +31,27 @@ Total: **30,897** lines of code across **595** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.0` (2026-10-26)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-16
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 3,204 · **Forks**: 103 · **Open issues**: 103 · **Contributors**: 22
+- **Stars**: 3,205 · **Forks**: 103 · **Open issues**: 103 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 24 · **Open PRs**: 9 · **Closed issues**: 83 · **Open issues**: 20 · **Commits**: 1608
+- **Releases**: 39 · **Merged PRs**: 24 · **Open PRs**: 10 · **Closed issues**: 83 · **Open issues**: 20 · **Commits**: 1611
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 4 | 0 | 1 | 2 |
-| last60d | 2026-10-17 | 1 | 1 | 6 | 1 | 5 | 21 |
-| 90d | 2026-09-17 | 1 | 1 | 7 | 1 | 6 | 117 |
-| last180d | 2026-06-19 | 6 | 3 | 8 | 4 | 11 | 401 |
-| 360d | 2025-12-21 | 9 | 7 | 9 | 12 | 18 | 654 |
-| last720d | 2024-12-26 | 20 | 20 | 9 | 64 | 20 | 1281 |
+| 30d | 2026-11-17 | 0 | 0 | 5 | 0 | 1 | 5 |
+| last60d | 2026-10-18 | 1 | 1 | 7 | 1 | 4 | 24 |
+| 90d | 2026-09-18 | 1 | 1 | 8 | 1 | 6 | 120 |
+| last180d | 2026-06-20 | 6 | 3 | 9 | 4 | 11 | 404 |
+| 360d | 2025-12-22 | 9 | 7 | 10 | 10 | 18 | 657 |
+| last720d | 2024-12-27 | 20 | 20 | 10 | 64 | 20 | 1283 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:05:34Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:06:15Z._
