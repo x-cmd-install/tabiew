@@ -14,11 +14,11 @@ x install tabiew
 
 ## Code insight
 
-Total: **31,203** lines of code across **597** files in the top 5 languages.
+Total: **31,225** lines of code across **597** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 30,817 | 88 | 4,342 | 593 |
+| Rust | 30,839 | 88 | 4,342 | 593 |
 | Toml | 195 | 0 | 15 | 2 |
 | Sh | 191 | 12 | 30 | 1 |
 | Markdown | 0 | 136 | 51 | 1 |
@@ -31,27 +31,27 @@ Total: **31,203** lines of code across **597** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.0` (2026-10-26)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-21
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 3,208 · **Forks**: 103 · **Open issues**: 103 · **Contributors**: 22
+- **Stars**: 3,208 · **Forks**: 103 · **Open issues**: 103 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 24 · **Open PRs**: 10 · **Closed issues**: 83 · **Open issues**: 20 · **Commits**: 1611
+- **Releases**: 39 · **Merged PRs**: 25 · **Open PRs**: 9 · **Closed issues**: 83 · **Open issues**: 20 · **Commits**: 1612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 5 | 0 | 1 | 5 |
-| last60d | 2026-10-22 | 1 | 1 | 7 | 1 | 4 | 8 |
-| 90d | 2026-09-22 | 1 | 1 | 8 | 1 | 6 | 82 |
-| last180d | 2026-06-24 | 6 | 3 | 9 | 4 | 11 | 400 |
-| 360d | 2025-12-26 | 9 | 7 | 10 | 10 | 18 | 628 |
-| last720d | 2024-12-31 | 20 | 20 | 10 | 64 | 20 | 1279 |
+| 30d | 2026-11-22 | 0 | 1 | 4 | 0 | 1 | 6 |
+| last60d | 2026-10-23 | 1 | 2 | 6 | 1 | 4 | 9 |
+| 90d | 2026-09-23 | 1 | 2 | 7 | 1 | 6 | 83 |
+| last180d | 2026-06-25 | 6 | 4 | 8 | 4 | 11 | 401 |
+| 360d | 2025-12-27 | 9 | 8 | 9 | 10 | 18 | 629 |
+| last720d | 2025-01-01 | 20 | 21 | 9 | 64 | 20 | 1280 |
 
 ## Release assets
 
@@ -72,6 +72,17 @@ Total: **31,203** lines of code across **597** files in the top 5 languages.
 | [tw-x86_64-unknown-linux-gnu](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-gnu) | 74.3 MiB | `native/linux/x64/glibc` |
 | [tw-x86_64-unknown-linux-musl](https://github.com/shshemi/tabiew/releases/download/v0.16.0/tw-x86_64-unknown-linux-musl) | 74.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/tabiew). **9** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.16.0` | ✅ latest |
+| Homebrew | `0.16.0` | ✅ latest |
+| Nix unstable | `0.16.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tabiew` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +92,4 @@ Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:29:35Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:48:42Z._
