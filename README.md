@@ -46,12 +46,12 @@ Total: **31,272** lines of code across **597** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 1 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-27 | 0 | 6 | 2 | 1 | 3 | 13 |
-| 90d | 2026-09-27 | 1 | 6 | 3 | 2 | 5 | 87 |
-| last180d | 2026-06-29 | 5 | 8 | 4 | 5 | 9 | 405 |
-| 360d | 2025-12-31 | 9 | 12 | 5 | 11 | 17 | 633 |
-| last720d | 2025-01-05 | 19 | 25 | 5 | 63 | 19 | 1280 |
+| 30d | 2026-11-27 | 0 | 1 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-28 | 0 | 6 | 2 | 1 | 3 | 10 |
+| 90d | 2026-09-28 | 1 | 6 | 3 | 2 | 5 | 62 |
+| last180d | 2026-06-30 | 5 | 8 | 4 | 5 | 9 | 392 |
+| 360d | 2026-01-01 | 9 | 12 | 5 | 11 | 17 | 614 |
+| last720d | 2025-01-06 | 19 | 25 | 5 | 62 | 19 | 1280 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:01Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:39:18Z._
