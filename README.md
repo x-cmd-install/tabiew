@@ -40,18 +40,18 @@ Total: **31,272** lines of code across **597** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 29 · **Open PRs**: 6 · **Closed issues**: 84 · **Open issues**: 19 · **Commits**: 1616
+- **Releases**: 39 · **Merged PRs**: 29 · **Open PRs**: 7 · **Closed issues**: 84 · **Open issues**: 19 · **Commits**: 1616
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-29 | 0 | 6 | 3 | 1 | 1 | 10 |
-| 90d | 2026-09-29 | 1 | 6 | 4 | 2 | 5 | 62 |
-| last180d | 2026-07-01 | 5 | 8 | 5 | 5 | 9 | 392 |
-| 360d | 2026-01-02 | 9 | 12 | 6 | 11 | 17 | 614 |
-| last720d | 2025-01-07 | 19 | 25 | 6 | 59 | 19 | 1280 |
+| 30d | 2026-11-29 | 0 | 1 | 2 | 0 | 0 | 10 |
+| last60d | 2026-10-30 | 0 | 6 | 4 | 1 | 1 | 10 |
+| 90d | 2026-09-30 | 1 | 6 | 5 | 2 | 5 | 62 |
+| last180d | 2026-07-02 | 5 | 8 | 6 | 5 | 9 | 392 |
+| 360d | 2026-01-03 | 9 | 12 | 7 | 11 | 17 | 614 |
+| last720d | 2025-01-08 | 19 | 25 | 7 | 59 | 19 | 1277 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for tabiew lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:12:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:08:55Z._
